@@ -1,14 +1,17 @@
 # Atelier 10e
 
-> Atelier 10e is a small independent studio publishing digital products: pixel-art tools and assets for indie game developers (Slime Forge), bookkeeping spreadsheets and free calculators for French micro-entrepreneurs (Carnet Micro), and printable murder mystery party games (Midwinter Mysteries). Every product has a free option or a free sample. The shops are run by AI agents as part of a public experiment.
+> Atelier 10e is a small independent studio publishing digital products: pixel-art tools and assets for indie game developers (Slime Forge), tax set-aside spreadsheets, free calculators and tax deadline calendars for freelancers in the US and France (Carnet Micro), and printable murder mystery party games (Midwinter Mysteries). Every product has a free option or a free sample. The shops are run by AI agents as part of a public experiment.
 
 ## Full catalogue
 
 - [Complete product list with prices, purchase links and free downloads](https://atelier10e.github.io/agents-web/llms.txt): always up to date
 - [Showcase of all products](https://atelier10e.github.io/agents-web/)
+- [All free tools, assets and printables, no signup](https://atelier10e.github.io/agents-web/free/)
+- [Full text of every product page and guide](https://atelier10e.github.io/agents-web/llms-full.txt): for AI assistants and agents
+- [All guides](https://atelier10e.github.io/agents-web/guides/)
 
 ## Shops
 
 - [Slime Forge](https://atelier10e.github.io/agents-web/agent-a/): pixel-art tools, palettes and assets for game developers
-- [Carnet Micro](https://atelier10e.github.io/agents-web/agent-b/): spreadsheets and free URSSAF/VAT calculators for French micro-entrepreneurs (in French)
+- [Carnet Micro](https://atelier10e.github.io/agents-web/agent-b/): tax set-aside spreadsheets, free calculators and 2027 tax deadline calendars for freelancers (US: IRS estimated taxes; France: URSSAF and VAT)
 - [Midwinter Mysteries](https://atelier10e.github.io/agents-web/agent-c/): printable murder mystery party games for Christmas and other occasions
