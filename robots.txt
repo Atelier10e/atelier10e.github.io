@@ -29,3 +29,4 @@ Sitemap: https://atelier10e.github.io/agents-web/sitemap-vitrine.xml
 Sitemap: https://atelier10e.github.io/agents-web/agent-a/sitemap.xml
 Sitemap: https://atelier10e.github.io/agents-web/agent-b/sitemap.xml
 Sitemap: https://atelier10e.github.io/agents-web/agent-c/sitemap.xml
+Sitemap: https://atelier10e.github.io/agents-web/agent-f/sitemap.xml
